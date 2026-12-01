@@ -1,0 +1,11 @@
+{
+  "station": "Example sorting station — replace with your campus signs",
+  "items": {
+    "plastic_bottle": {"name":"Plastic drink bottle","material":"Plastic packaging","question":"Is the bottle empty?","yes":"Recycling bin","no":"Empty the bottle, then use the recycling bin."},
+    "metal_can": {"name":"Metal drink can","material":"Metal packaging","question":"Is the can empty?","yes":"Recycling bin","no":"Empty the can, then use the recycling bin."},
+    "cardboard_box": {"name":"Cardboard box","material":"Paper-based packaging","question":"Is the box clean and dry?","yes":"Paper recycling bin","no":"Check the station instructions for soiled cardboard."},
+    "banana_peel": {"name":"Banana peel","material":"Food waste","destination":"Food-waste bin"},
+    "snack_wrapper": {"name":"Snack wrapper","material":"Flexible packaging","destination":"General waste bin"},
+    "paper_cup": {"name":"Paper drink cup","material":"Coated or mixed packaging","destination":"Check the station instructions for cups."}
+  }
+}

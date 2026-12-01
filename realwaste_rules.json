@@ -1,0 +1,14 @@
+{
+  "station": "Example station · verify destinations against your campus signs",
+  "items": {
+    "cardboard": {"name":"Cardboard","material":"Paper-based material","question":"Is it clean, dry and accepted at this station?","yes":"Paper recycling bin","no":"Check the station instructions."},
+    "food_organics": {"name":"Food organics","material":"Food waste","destination":"Use food-waste collection if accepted here."},
+    "glass": {"name":"Glass","material":"Glass","destination":"Check the station’s glass collection instructions."},
+    "metal": {"name":"Metal","material":"Metal","question":"Is it an empty container accepted here?","yes":"Recycling bin","no":"Check the station instructions."},
+    "miscellaneous_trash": {"name":"Miscellaneous trash","material":"Other waste","destination":"Check the station instructions for this item."},
+    "paper": {"name":"Paper","material":"Paper-based material","question":"Is it clean, dry and accepted here?","yes":"Paper recycling bin","no":"Check the station instructions."},
+    "plastic": {"name":"Plastic","material":"Plastic","question":"Is it empty and listed on this station’s recycling sign?","yes":"Recycling bin","no":"Check the station instructions."},
+    "textile_trash": {"name":"Textile trash","material":"Fabric","destination":"Check for a textile collection point."},
+    "vegetation": {"name":"Vegetation","material":"Plant waste","destination":"Use garden-waste collection if accepted here."}
+  }
+}
